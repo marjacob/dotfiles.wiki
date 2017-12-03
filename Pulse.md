@@ -13,6 +13,6 @@ load-module module-switch-on-connect
 ```
 ## Restart pulseaudio
 ```
-pulseaudio -k
+pulseaudio --kill
 pulseaudio --start
 ```
